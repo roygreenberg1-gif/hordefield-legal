@@ -23,7 +23,7 @@
 <body>
 
 <h1>Privacy Policy for ZomBlitz</h1>
-<p class="meta">Last updated: 13 November 2026</p>
+<p class="meta">Last updated: 27 November 2026</p>
 
 <p>
   ZomBlitz: Gun Heroes ("ZomBlitz", "the game") is developed and published by Roy Greenberg, who publishes it on Google Play under the developer name PlayRG.
@@ -46,23 +46,22 @@
   On Android, the game offers optional reward videos from Google AdMob, always non-personalised, and sells
   in-game items through Google Play; our server checks each purchase with Google Play before it is delivered.
   The game gives each installation a random, anonymous sign-in with Google's Firebase service, used to check
-  purchases and for INVITE FRIENDS.
+  purchases, for INVITE FRIENDS and for the LEAGUE boards, which every player can see.
 </p>
 <p>
   Roy Greenberg, an individual developer in Israel, decides how this information is used (he is its "controller" under
   Israel's Privacy Protection Law); you can reach him at the address at the end of this policy. You are not required by
   law to give the game any information. If you answer NO THANKS, or switch statistics off later, the game works the same;
-  only what this policy says is always sent is sent (on iPhone, no statistics at all). TEAM mode, Quick Match, purchases and
-  INVITE FRIENDS need the information described in their sections in order to work, so if you do not want that
+  only what this policy says is always sent is sent (on iPhone, no statistics at all). TEAM mode, Quick Match, purchases,
+  INVITE FRIENDS and the LEAGUE boards need the information described in their sections in order to work, so if you do not want that
   information used, do not use those features.
 </p>
 
 <h2>What the game does not collect</h2>
 <ul>
-  <li>No phone number, and we do not ask for your name (an email address only if you write to us). One exception: if you are
-    signed in to Google Play Games or Game Center, its display name, which can be your real name, is sent through Photon to
-    the other players in a TEAM room (joined with a room code), and only to them. Quick Match uses a gamer tag the game makes
-    for you (see "Team mode and Quick Match").</li>
+  <li>No phone number, and we do not ask for your name (an email address only if you write to us). One exception: a name you
+    choose yourself, which every player sees on the LEAGUE boards and in ONLINE (see "League boards"). Your Google Play
+    Games or Game Center name is never shown to other players.</li>
   <li>No payment details: Google Play handles payment, and we never receive your card, your name or your email address
     from it.</li>
   <li>No precise location. Firebase works out a rough area (country or city) from the connection's IP
@@ -120,8 +119,10 @@
 
 <h2>Reward videos (Google AdMob, Android)</h2>
 <p>
-  On Android, the game offers optional reward videos (for example, a revive or extra coins). A video is requested only
-  for an offer on screen, and plays only when you tap to watch it. The videos are served by Google AdMob, a service of
+  On Android, the game offers optional reward videos (for example, a revive or extra coins). So that a video is ready when
+  one is offered, the game may ask AdMob for one when a stage starts, and it plays only when you tap to watch it.
+  AdMob's software starts when the game loads, with children's settings until you answer the age question; it may
+  contact Google to set itself up, but no video is requested before you have answered the age question. The videos are served by Google AdMob, a service of
   Google. Every request asks for <strong>non-personalised</strong> advertising: the advertisements are not chosen from
   your interests or your activity in other apps, and the content is limited to a PG rating (G for a player under 13; see below). To serve a video, count
   it, limit how often the same one is shown and prevent fraud, AdMob receives from your phone your device's IP
@@ -161,13 +162,22 @@
 
 <h2>The anonymous sign-in (Firebase Authentication)</h2>
 <p>
-  To check purchases and to run INVITE FRIENDS, the game signs this installation in to Firebase Authentication, a
+  To check purchases, and to run INVITE FRIENDS and the LEAGUE boards, the game signs this installation in to Firebase
+  Authentication, a
   service of Google, anonymously: Firebase creates a random id for the installation and nothing else is given to it -
-  no name, email, phone number or account. The id stays on this phone; a new phone or a reinstall gets a new one.
-  This sign-in is separate from the statistics question, because purchases and invites cannot work without it.
+  no name, email, phone number or account. The id stays on this phone; a new phone, a reinstall, clearing the game's
+  data or RESET GAME gets a new one. This sign-in is separate from the statistics question, because purchases, invites
+  and the boards cannot work without it. On the LEAGUE boards this id is your BOARD ID, and it is public.
   On Android, these requests also carry a Firebase App Check token: Google Play Integrity, on your phone, tells Google
   that the request comes from this game as installed from Google Play on a genuine device, and the token carries only
   that answer - no statistics, usage data or personal details.
+</p>
+<p>
+  <strong>How long.</strong> Firebase keeps each anonymous sign-in (the random id and when it was made and last used,
+  nothing else); it is not deleted automatically or on a deletion request, because a phone still using it needs it
+  for purchases, invites and the boards - the records filed under it are what we delete. A reinstall, clearing the game's data or RESET GAME
+  starts a new anonymous sign-in and does not delete the old one or the records filed under it (purchase records, invite
+  records and LEAGUE entries, each kept as its own section says).
 </p>
 
 <h2>Invite friends</h2>
@@ -178,13 +188,72 @@
   this to other players, but a record is read by its code: anyone who knows a code can read that code's record (the random
   ids in it, nothing else). On Android, if you install the game from a friend's invite link, the game reads the link's code from Google
   Play's install referrer on your phone; only the code is kept. INVITE FRIENDS is not offered to players under 13.
+  Invite records are kept until you ask us to delete them, or until we close INVITE FRIENDS.
+</p>
+
+<h2>League boards</h2>
+<p>
+  The LEAGUE page shows global boards of Survival results: HORDE for the day, the week and the month, and BOSS for the
+  day and the week (all in UTC). Before any of your Survival results is sent to the boards, the game tells you in a
+  window that the boards are public. When a Survival run beats your own entry on a board that is running, the game
+  stores in Cloud Firestore (Google Cloud, for us, in the United States), under your installation's anonymous sign-in id
+  (your BOARD ID): the name you are shown under, the number of waves you cleared and how long the run took, the time
+  our server received it, whether the game runs on Android or iPhone, and the date the entry is due to be deleted. A
+  result set without a connection waits on your phone and is sent later, if its board is still running.
+</p>
+<p>
+  <strong>The boards are public.</strong> Every player sees each entry's place, name, waves and time, and anyone on the
+  internet who asks our database for the boards can also read each entry's BOARD ID, server time, platform and deletion
+  date. If you are 18 or over, you are shown under a name the game made for you (like SwiftFox27) until you choose one;
+  anyone else is shown under a "Survivor #" name followed by six characters made from their BOARD ID. CHANGE NAME lets
+  a player aged 18 or over type a name (English letters, digits and a few symbols, through a word filter). It can be
+  changed every three days; the first change is free, later ones cost 50 diamonds. The same name is shown to the players
+  you meet ONLINE (TEAM rooms and Quick Match). It is shown to every player, so do not use your real name or anything
+  that identifies you. A player the age screen or the app store reports as 13 to 17, or whose age the app store has not
+  yet confirmed, cannot choose a name.
+</p>
+<p>
+  <strong>A chosen name is yours alone.</strong> No other player can take it while you use it. Capital letters, spaces
+  and the symbols _ - . do not make a name different, and the digits 0 and 1 count as the letters O and I. To keep it
+  yours, our database (Cloud Firestore) keeps the name together with your BOARD ID and the time you took it. Anyone who
+  asks our database for a particular name can see whether it is taken and by which BOARD ID, but the list of names
+  cannot be read. When you change your name on the phone that took it, the old one is freed at the same moment. If you move
+  to a new phone with CLOUD SAVE, your name comes with your saved game, but a name you then change stays taken under your
+  earlier BOARD ID until you ask us to delete it. After RESET GAME your name does not come back: it stays taken under your
+  earlier BOARD ID until you ask us to delete it.
+</p>
+<p>
+  <strong>Reports.</strong> The <strong>!</strong> beside a chosen name, on a board, in an online room or after a team
+  run, reports that name to us and hides it on your phone. A report from a board holds the board, the reported player's
+  BOARD ID and name, your own BOARD ID and the time; a report from an online room holds the name, the word "online",
+  your own BOARD ID and the time - no ID of the reported player. Reports reach the developer by email at most once an
+  hour; other players never see them. We may hide a name for every player (its player is then shown under the name the
+  game made for them, and other players see their hero's name) or remove an entry. A name we hide stays taken, so no
+  one else can use it either. The list of hidden names, which the game reads, holds only the names.
+</p>
+<p>
+  <strong>Prizes.</strong> When a board has closed, the game reads the board to work out your final place and pays its
+  prize in the game. Nothing more is sent for it.
+</p>
+<p>
+  <strong>How long.</strong> Entries are deleted automatically 30 days after a daily board closes, 90 days after a
+  weekly board closes and 365 days after a monthly board closes; reports 90 days after they are made (usually within a
+  day of those dates). A hidden name stays on the list until we restore it or you ask us to delete it. A name you hold
+  is kept while you hold it: it is deleted when you change it, or when you ask us to delete your data (include your
+  BOARD ID, and your name if you have moved to a new phone or used RESET GAME). If you stop playing, your name stays
+  taken until you ask us to delete it.
+</p>
+<p>
+  <strong>Players under 13.</strong> Nothing is sent to the boards: no entry, no name and no report. Their own phone
+  shows them at the place their best result would hold, worked out by reading the boards without the anonymous
+  sign-in. If we learn that a player under 18 chose a name, we remove it on request, from closed boards too.
 </p>
 
 <h2>Writing to us, and test builds</h2>
 <p>
   CONTACT US in Settings opens your own mail app with a message that includes the game's version, your
-  phone's model and system, and your Player ID (a random code made by the game, not tied to your phone or
-  any account). We receive it only if you send it, together with your email address. Support emails are
+  phone's model and system, your Player ID (a random code made by the game, not tied to your phone or
+  any account) and your BOARD ID (the anonymous sign-in's id, if the game has one). We receive it only if you send it, together with your email address. Support emails are
   deleted when the issue is closed, or on request. Test builds that we give to testers outside the stores can also
   share a play log of your attempts, only when you press SEND TEST LOG and choose where to send it; the versions on
   Google Play and the App Store do not have it.
@@ -211,27 +280,33 @@
   the newest on each store, so it can tell you when an update is ready. The same file can carry a short notice from us and
   can switch a feature off for everyone if it breaks. When that file says there is new MAIL, the game also reads
   <code>mail.json</code>, a public file with the studio's messages and gifts; a message meant for one player names them only by
-  a one-way code made from their Player ID, which the game checks on the phone. Gifts from inviting friends, leagues and
-  coming back are worked out by the game on the phone and shown in MAIL. These requests carry nothing about you or your game. As with
+  a one-way code made from their Player ID, which the game checks on the phone. Gifts from inviting friends and
+  coming back are worked out by the game on the phone, and league prizes from the boards it reads; all are shown in
+  MAIL. These requests carry nothing about you or your game. As with
   any internet request, the website's host (GitHub) sees your device's IP address, under GitHub's own privacy policy. The game does
   not record or keep it.
 </p>
 
-<h2>Team mode and Quick Match (Photon)</h2>
+<h2>ONLINE: TEAM rooms and Quick Match (Photon)</h2>
 <p>
-  If you choose to play TEAM mode, the game connects to Photon, a multiplayer service run by Exit Games GmbH (Germany), to link
+  If you choose to play ONLINE (a TEAM room or Quick Match), the game connects to Photon, a multiplayer service run by Exit Games GmbH (Germany), to link
   your phone with your friends' phones. While you are in a room, Photon receives your device's IP address and the game data needed
   to play together: the room code, your player name, your hero, its level and your weapon, where you move and shoot, your health and your kills. The other players in
-  the room see your player name, your hero and how it plays. In a TEAM room (joined with a room code), the other players see your Google Play Games name (Android) or Game Center name (iPhone) if you are signed in to it; otherwise they see a gamer tag the game makes for you. In Quick Match, other players see only a gamer tag the game makes for you. A player under 13 (by the age screen or the store) always gets a made-up name, a new one for every match, and never an account name. The game sends Photon no email or advertising ID. We use Photon only to
+  the room see your player name, your hero and how it plays. In TEAM rooms and Quick Match alike, the other players see the name you chose with CHANGE NAME (see "League boards") if you are 18 or over and have chosen one; otherwise they see a gamer tag the game makes for you. The iPhone version, which has no LEAGUE, shows other players by their hero's name instead of a name they typed. Your Google Play Games or Game Center name is never shown to other players. A player under 13 (by the age screen or the store) always gets a made-up name, a new one for every match, and never an account name. The game sends Photon no email or advertising ID. We use Photon only to
   connect the players; Photon handles this data under its own privacy policy:
   <a href="https://www.photonengine.com/privacy">https://www.photonengine.com/privacy</a>. Playing alone does not connect to Photon.
-  Game traffic in TEAM and Quick Match is not encrypted.
+  Game traffic in TEAM and Quick Match is encrypted in transit.
+</p>
+<p>
+  Android versions before 1.0.3: until you update, there are no LEAGUE boards with other players and no RESET GAME; in a TEAM
+  room (joined with a room code) the other players may see your Google Play Games name if you are signed in to it, otherwise
+  a gamer tag the game makes (a player under 13 always gets a made-up name, a new one for every match); and game traffic in TEAM and Quick Match is not encrypted in transit. Please update to the latest version.
 </p>
 <p>
   Quick Match puts you in a team with other players without a room code. The game measures which Photon region answers
   fastest and searches there. To make teams of similar strength, it sends Photon your team size and a strength level worked
-  out from your hero's level and your weapon's tier. In Quick Match every player, you included, is shown only by a name the
-  game makes, never by a Google Play Games or Game Center name. In TEAM and Quick Match runs, players can talk only with a
+  out from your hero's level and your weapon's tier. In Quick Match, as in TEAM rooms, every player is shown by the name they
+  chose or a name the game makes, never by a Google Play Games or Game Center name. In TEAM and Quick Match runs, players can talk only with a
   fixed set of short phrases and markers built into the game, with no free text, and can give each other likes, which the
   game counts. Photon passes these on
   to the players in the run and the game does not keep them on any server. So that you can come back to a run after a short
@@ -244,7 +319,13 @@
 <h2>Where your progress is stored</h2>
 <p>
   Your progress, coins, purchased items and settings are saved on your device, protected against editing. Uninstalling the
-  game or clearing its data deletes them from the device.
+  game, clearing its data, or RESET GAME (Settings &gt; DELETE DATA) deletes them from the device. RESET GAME erases
+  everything the game saved on this phone, including your settings and your answers to the game's questions (except an
+  app store's report that the player is under 13; see Children), and, on Android when you have a Google Play Games cloud
+  save, that cloud save too: the game then starts from the beginning on every device signed in to that account (an
+  older version of the game first asks to be updated). If you
+  have a cloud save, RESET GAME needs an internet connection and erases nothing until the cloud save is reset. It does
+  not delete anything on our servers.
 </p>
 <p>
   On Android, the game offers to sign in to Google Play Games when it starts. Signing in is optional: if you
@@ -267,11 +348,14 @@
 
 <h2>Your age</h2>
 <p>
-  The game asks your age once, on a neutral screen. Your answer stays only on your device: it is never sent to us, to our
+  The game asks your age on a neutral screen the first time it runs on a phone. Your answer is kept only on that phone,
+  so the game asks again only if its data on the phone is erased (by uninstalling the game, clearing its data, or RESET
+  GAME). Your answer stays only on your device: it is never sent to us, to our
   service providers or to anyone else, and it is not part of your cloud save. The game uses it on your device only, to
   limit features: if you are under 13, it sends no statistics, on Android shows only reward videos that are
-  non-personalised and suitable for children, and offers no friend invites; if you are under 18, it turns off
-  advertising measurement. If your app store tells the game you are younger, the younger age applies.
+  non-personalised and suitable for children, offers no friend invites and sends nothing to the LEAGUE boards; if you
+  are under 18, or the app store has not yet confirmed your age, you cannot choose a player name and appear on the boards
+  only under a "Survivor #" name; if you are under 18, it turns off advertising measurement. If your app store tells the game you are younger, the younger age applies.
 </p>
 
 <h2>Children</h2>
@@ -281,11 +365,11 @@
   the Terms of Service). If a player's answer on the age screen, or the app store, tells the game that
   a player is under 13, the game
   sends no statistics and no crash reports; on Android offers only reward videos that are non-personalised and suitable for
-  children; offers no INVITE FRIENDS; sets no reminders; and does not ask for a store rating.
+  children; offers no INVITE FRIENDS; sends nothing to the LEAGUE boards; sets no reminders; and does not ask for a store rating.
 </p>
 <p>
   Such a player can still play TEAM and Quick Match. There, Photon receives their device's IP address and the game data
-  described under "Team mode and Quick Match" only to connect and run the match; we keep none of it. They can use only
+  described under "ONLINE: TEAM rooms and Quick Match" only to connect and run the match; we keep none of it. They can use only
   the fixed phrases, markers and likes built into the game, never free text, and they are shown only by a name the game
   makes, a new random one for every match, in Quick Match and in TEAM alike. On Android, the
   anonymous sign-in and App Check described above still work for them, only so that a purchase can
@@ -294,7 +378,11 @@
 <p>
   When the age screen or the app store tells the game that a player is under 13, the game stops statistics at once and
   deletes the statistics still waiting on the phone to be sent, both the game's own and those Firebase was holding; nothing more is sent. Statistics sent before then are deleted on request (see "Your rights")
-  or at the end of the periods above. From then on, apart from purchase records (see "Purchases"), we collect nothing new about such a player.
+  or at the end of the periods above. From then on, and for as long as the game's data stays on that phone, the game
+  collects nothing new about that player apart from purchase records (see "Purchases"). An under-13 answer from the app
+  store is kept on the phone even through RESET GAME, and on Android the store is asked again in every session. An under-13 answer
+  given on the game's age screen is kept only on the phone, like the rest of the game's data: if that data is erased (by
+  uninstalling the game, clearing its data, or RESET GAME), the game asks the age again.
 </p>
 <p>
   For such a player, the identifiers the game still uses (the anonymous sign-in and App Check token, and the connection to
@@ -328,11 +416,17 @@
   must keep; Google then removes its backup copies on its own schedule.
 </p>
 <p>
-  To ask us to delete the statistics kept for your installation, you can also tap DELETE DATA in the game's Settings,
-  which writes the request for you. Basic counts (sent on Android whatever you answer) carry no Player ID, so
+  To ask us to delete the data kept for your installation, you can also tap DELETE DATA in the game's Settings, which
+  writes the request for you with your Player ID and BOARD ID. The same window has RESET GAME, which erases the game's
+  data on this phone and your Google Play Games cloud save, and deletes nothing on our servers. If you want both, send the request first: after a reset
+  the game uses new IDs, and without your earlier Player ID (and BOARD ID) we may not be able to find your data. If you
+  have already reset, tell us your invite code or LEAGUE name, if you remember them, and we will look for your records
+  with them. Basic counts (sent on Android whatever you answer) carry no Player ID, so
   they cannot be singled out for deletion; they are removed with the retention periods above. Invite records can be
   deleted on request too: include your invite code (YOUR CODE on the INVITE FRIENDS page), because invite records are
-  filed by code, not by Player ID. Purchase and refund records are kept for 3 years to prevent fraud, handle refunds and meet
+  filed by code, not by Player ID. League entries and reports are filed by BOARD ID, not by Player ID: DELETE DATA and
+  CONTACT US add your BOARD ID to the email for you (it is also shown in the LEAGUE page's i window). If you keep playing
+  Survival afterwards, new results are entered again. Purchase and refund records are kept for 3 years to prevent fraud, handle refunds and meet
   legal obligations, as described above, and are then deleted automatically. If you have any other question about your privacy, write to us too.
 </p>
 
@@ -348,6 +442,25 @@
   us what we hold about your installation, and ask us to correct or delete it: write to the address below with the
   Player ID shown in the game's Settings. We answer within 30 days. If we turn down a request, you can ask us to
   look at it again by replying to our answer.
+</p>
+
+<h2>How we respond to Do Not Track signals</h2>
+<p>
+  "Do Not Track" is a setting in some web browsers. There is no agreed standard for what a website or app should do when
+  it receives one, and an app such as this game does not receive browser signals at all. So neither this website nor the
+  game changes what it does in response to a Do Not Track signal. This website sets no cookies.
+</p>
+<p>
+  Other parties: on Android, Google AdMob, which serves the reward videos, receives the advertising ID and the other
+  information listed in "Reward videos (Google AdMob, Android)", which Google may connect with your activity over time and
+  in other apps and websites (for example to count ads, limit how often one is shown and prevent fraud), but not to choose
+  the ads you see; for a player under 13 it does not use the advertising ID. On Android, if you are 18 or over, outside the
+  European Economic Area, the United Kingdom and Switzerland, and agreed to detailed statistics, Google Ads measurement may
+  also use these statistics, as described in "Game statistics and crash reports (Firebase)".
+</p>
+<p>
+  What you can do: switch DETAILED STATISTICS off in the game's Settings to stop the Google Ads measurement, and reset or
+  delete your advertising ID in your phone's settings.
 </p>
 
 <h2>Changes to this policy</h2>
