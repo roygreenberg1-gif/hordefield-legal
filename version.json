@@ -1,6 +1,6 @@
 {
   "android_latest": 15,
-  "android_min": 0,
+  "android_min": 15,
   "ios_latest": "1.0",
   "ios_min": "",
   "notice": {
