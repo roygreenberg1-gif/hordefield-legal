@@ -4,12 +4,12 @@
   "ios_latest": "1.0",
   "ios_min": "",
   "notice": {
-    "id": "",
-    "title": "",
-    "body": "",
-    "until": "",
+    "id": "update103-1128",
+    "title": "UPDATE NEEDED",
+    "body": "This version of ZomBlitz is too old.\nUpdate it in Google Play to keep playing - your progress stays.",
+    "until": "2026-11-29",
     "min_version_code": 0,
-    "max_version_code": 0
+    "max_version_code": 14
   },
   "kill": {
     "ads": false,
