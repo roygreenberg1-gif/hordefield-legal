@@ -23,12 +23,12 @@
 <body>
 
 <h1>Privacy Policy for ZomBlitz</h1>
-<p class="meta">Last updated: 27 November 2026</p>
+<p class="meta">Last updated: 28 November 2026</p>
 
 <p>
   ZomBlitz: Gun Heroes ("ZomBlitz", "the game") is developed and published by Roy Greenberg, who publishes it on Google Play under the developer name PlayRG.
-  This policy applies to the Android application with the package name <code>com.greenberg.hordefield</code>
-  and to the iPhone application with the bundle identifier <code>com.greenberg.hordefield</code>.
+  This policy applies to the Android application with the package name <code>com.greenberg.hordefield</code>.
+  The iPhone version has its own privacy policy: <a href="https://roygreenberg1-gif.github.io/zomblitz/privacy-policy.html">https://roygreenberg1-gif.github.io/zomblitz/privacy-policy.html</a>
 </p>
 
 <h2>The short version</h2>
@@ -39,8 +39,8 @@
   It sends game statistics and crash reports to Google's Firebase service so we can find what is hard
   and fix what breaks: on Android, an anonymous "app opened" count from the first start (outside the European Economic
   Area, the United Kingdom and Switzerland), basic game counts and crash reports once you answer the statistics question,
-  and detailed statistics only if you agree (once the game knows a player is under 13, no statistics at all; see Children); on iPhone,
-  nothing unless you agree. Your progress stays on your device, and on Android
+  and detailed statistics only if you agree (once the game knows a player is under 13, no statistics at all; see Children).
+  Your progress stays on your device, and on Android
   it is also backed up to your Google Play Games account if you sign in to it. TEAM mode
   and Quick Match connect you with other players through the Photon multiplayer service.
   On Android, the game offers optional reward videos from Google AdMob, always non-personalised, and sells
@@ -52,7 +52,7 @@
   Roy Greenberg, an individual developer in Israel, decides how this information is used (he is its "controller" under
   Israel's Privacy Protection Law); you can reach him at the address at the end of this policy. You are not required by
   law to give the game any information. If you answer NO THANKS, or switch statistics off later, the game works the same;
-  only what this policy says is always sent is sent (on iPhone, no statistics at all). TEAM mode, Quick Match, purchases,
+  only what this policy says is always sent is sent. TEAM mode, Quick Match, purchases,
   INVITE FRIENDS and the LEAGUE boards need the information described in their sections in order to work, so if you do not want that
   information used, do not use those features.
 </p>
@@ -61,7 +61,7 @@
 <ul>
   <li>No phone number, and we do not ask for your name (an email address only if you write to us). One exception: a name you
     choose yourself, which every player sees on the LEAGUE boards and in ONLINE (see "League boards"). Your Google Play
-    Games or Game Center name is never shown to other players.</li>
+    Games name is never shown to other players.</li>
   <li>No payment details: Google Play handles payment, and we never receive your card, your name or your email address
     from it.</li>
   <li>No precise location. Firebase works out a rough area (country or city) from the connection's IP
@@ -83,7 +83,7 @@
   question, the game sends one anonymous "app opened" event and Firebase's own automatic counts (such as first open and
   session start), without your Player ID or the advertising ID, and with analytics storage denied; none of the game's
   other events and no crash reports are sent until you answer.
-  Elsewhere, and on iPhone, nothing is sent before you answer.
+  Elsewhere, nothing is sent before you answer.
 </p>
 <ul>
   <li><strong>What is sent:</strong> game events such as a stage started or ended and how it went, coins and
@@ -93,20 +93,16 @@
     game was doing when it stopped, the phone model and system version); general facts sent with every
     event (phone model, system version, language, game version, when the game was first opened, and how
     many times it has been played); and an installation identifier that Firebase creates for this copy of
-    the game. On iPhone, Firebase may also read the identifier for vendor (IDFV), a code Apple gives each
-    developer for its own apps on a device; it is not the advertising identifier.</li>
+    the game.</li>
   <li><strong>On Android:</strong> basic game counts and crash reports are always sent once you answer. If you choose
     "YES, COUNT ME IN" (or switch on DETAILED STATISTICS in Settings), detailed statistics are also kept
     for this installation, together with your Player ID, so a deletion request can find them. The same
     Player ID appears in emails you send us from the game. Outside the European Economic Area, the United Kingdom and
     Switzerland, a yes from a player aged 18 or over also lets Google Ads measure our advertising campaigns with these statistics (consent for ad
     storage and ad user data; never for personalised advertising).</li>
-  <li><strong>On iPhone:</strong> nothing is sent unless you answer "YES, COUNT ME IN". If you answer "NO THANKS", or
-    switch STATISTICS off in Settings, no statistics and no crash reports are sent.</li>
   <li><strong>Settings from our side (Remote Config):</strong> the game also uses Firebase Remote Config, from Google,
     so we can change some of its settings without an update (for example, switch a feature off if it breaks) and try
-    variants of the game with groups of players. It starts at the same time as the statistics above (on iPhone only
-    if you answer "YES, COUNT ME IN"), uses the same installation identifier, and sends nothing else about you.</li>
+    variants of the game with groups of players. It starts at the same time as the statistics above, uses the same installation identifier, and sends nothing else about you.</li>
   <li><strong>How long:</strong> Analytics data about your installation is kept for 14 months; crash
     reports for 90 days. Totals and summary reports that do not identify any player or installation may
     be kept longer.</li>
@@ -131,14 +127,12 @@
   <a href="https://policies.google.com/technologies/partner-sites">How Google uses information from sites or apps that use its services</a>.
   The game sends AdMob nothing else about you. For players under 13, every request is marked as a request for a child:
   Google does not use the advertising ID, and only ads rated for general audiences (G) are shown (see Children).
-  This version of the game on iPhone has no reward videos.
 </p>
 
 <h2>Purchases (Google Play, and our check)</h2>
 <p>
   On Android, purchases are made through Google Play, which handles the payment under its own privacy policy. We do
   not receive your payment details, name or email address; Google Play gives us an order number for each purchase.
-  This version of the game on iPhone has no purchases.
 </p>
 <p>
   So that each purchase is real and delivered once, the game sends our server the purchase's details from Google
@@ -198,7 +192,7 @@
   window that the boards are public. When a Survival run beats your own entry on a board that is running, the game
   stores in Cloud Firestore (Google Cloud, for us, in the United States), under your installation's anonymous sign-in id
   (your BOARD ID): the name you are shown under, the number of waves you cleared and how long the run took, the time
-  our server received it, whether the game runs on Android or iPhone, and the date the entry is due to be deleted. A
+  our server received it, the platform the game runs on, and the date the entry is due to be deleted. A
   result set without a connection waits on your phone and is sent later, if its board is still running.
 </p>
 <p>
@@ -255,8 +249,8 @@
   phone's model and system, your Player ID (a random code made by the game, not tied to your phone or
   any account) and your BOARD ID (the anonymous sign-in's id, if the game has one). We receive it only if you send it, together with your email address. Support emails are
   deleted when the issue is closed, or on request. Test builds that we give to testers outside the stores can also
-  share a play log of your attempts, only when you press SEND TEST LOG and choose where to send it; the versions on
-  Google Play and the App Store do not have it.
+  share a play log of your attempts, only when you press SEND TEST LOG and choose where to send it; the version on
+  Google Play does not have it.
 </p>
 
 <h2>Reminders</h2>
@@ -269,8 +263,8 @@
 <h2>Checking the time</h2>
 <p>
   To stop timed rewards from being collected early by changing the phone's clock, the game asks a web server for the current time:
-  <code>www.apple.com</code> on iPhone, <code>www.google.com</code> on Android. The request carries nothing about you or your game. As
-  with any internet request, the server sees your device's IP address, under Apple's or Google's own privacy policy. The game does not
+  <code>www.google.com</code>. The request carries nothing about you or your game. As
+  with any internet request, the server sees your device's IP address, under Google's own privacy policy. The game does not
   record or keep it.
 </p>
 
@@ -292,7 +286,7 @@
   If you choose to play ONLINE (a TEAM room or Quick Match), the game connects to Photon, a multiplayer service run by Exit Games GmbH (Germany), to link
   your phone with your friends' phones. While you are in a room, Photon receives your device's IP address and the game data needed
   to play together: the room code, your player name, your hero, its level and your weapon, where you move and shoot, your health and your kills. The other players in
-  the room see your player name, your hero and how it plays. In TEAM rooms and Quick Match alike, the other players see the name you chose with CHANGE NAME (see "League boards") if you are 18 or over and have chosen one; otherwise they see a gamer tag the game makes for you. The iPhone version, which has no LEAGUE, shows other players by their hero's name instead of a name they typed. Your Google Play Games or Game Center name is never shown to other players. A player under 13 (by the age screen or the store) always gets a made-up name, a new one for every match, and never an account name. The game sends Photon no email or advertising ID. We use Photon only to
+  the room see your player name, your hero and how it plays. In TEAM rooms and Quick Match alike, the other players see the name you chose with CHANGE NAME (see "League boards") if you are 18 or over and have chosen one; otherwise they see a gamer tag the game makes for you. Your Google Play Games name is never shown to other players. A player under 13 (by the age screen or the store) always gets a made-up name, a new one for every match, and never an account name. The game sends Photon no email or advertising ID. We use Photon only to
   connect the players; Photon handles this data under its own privacy policy:
   <a href="https://www.photonengine.com/privacy">https://www.photonengine.com/privacy</a>. Playing alone does not connect to Photon.
   Game traffic in TEAM and Quick Match is encrypted in transit.
@@ -306,7 +300,7 @@
   Quick Match puts you in a team with other players without a room code. The game measures which Photon region answers
   fastest and searches there. To make teams of similar strength, it sends Photon your team size and a strength level worked
   out from your hero's level and your weapon's tier. In Quick Match, as in TEAM rooms, every player is shown by the name they
-  chose or a name the game makes, never by a Google Play Games or Game Center name. In TEAM and Quick Match runs, players can talk only with a
+  chose or a name the game makes, never by a Google Play Games name. In TEAM and Quick Match runs, players can talk only with a
   fixed set of short phrases and markers built into the game, with no free text, and can give each other likes, which the
   game counts. Photon passes these on
   to the players in the run and the game does not keep them on any server. So that you can come back to a run after a short
@@ -335,12 +329,12 @@
   it back on a new phone or after reinstalling. Google keeps that copy under its own privacy policy; we cannot see it.
   Your game settings on the phone, such as your answer to the statistics question, are not included.
   You can delete the copy and stop the backup in the Google Play Games app (your profile, then settings)
-  or at <a href="https://myaccount.google.com">myaccount.google.com</a>. On iPhone there is no backup by the game.
+  or at <a href="https://myaccount.google.com">myaccount.google.com</a>.
 </p>
 
 <h2>The app stores</h2>
 <p>
-  Google Play and the App Store handle the download, and Google Play handles payments, and they may collect information
+  Google Play handles the download and payments, and it may collect information
   about them under their own privacy policies. Apart from the purchase details described above, we receive only the
   aggregated, anonymous statistics the stores give every developer (for example, how many people installed the game)
   and the sales reports they give every seller.
