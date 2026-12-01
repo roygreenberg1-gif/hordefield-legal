@@ -172,8 +172,8 @@
   that gives both its BOARD ID and your Player ID, as DELETE DATA and CONTACT US in the game's Settings write them for you
   (the BOARD ID is public on the boards, so we do not act on it alone), together with the records filed under it that we
   delete on request; purchase and refund records keep its id for their 3 years, as described above. A phone that keeps
-  playing then gets a new one, and a name you chose is registered again under the new BOARD ID if no one has taken it
-  meanwhile. A reinstall, clearing the game's data or RESET GAME starts a new anonymous sign-in and does not delete the
+  playing then gets a new one. A name you chose stays reserved under the old BOARD ID, so that no one else can take it, and
+  the phone or saved game that took it keeps using it (see "League boards"). A reinstall, clearing the game's data or RESET GAME starts a new anonymous sign-in and does not delete the
   old one or the records filed under it (purchase records, invite records and LEAGUE entries, each kept as its own
   section says). Ask us to delete those records (see "Your rights"); we delete the old sign-in itself only with its BOARD
   ID and the Player ID it was used with.
@@ -216,10 +216,10 @@
   and the symbols _ - . do not make a name different, and the digits 0 and 1 count as the letters O and I. To keep it
   yours, our database (Cloud Firestore) keeps the name together with your BOARD ID and the time you took it. Anyone who
   asks our database for a particular name can see whether it is taken and by which BOARD ID, but the list of names
-  cannot be read. When you change your name on the phone that took it, the old one is freed at the same moment. If you move
+  cannot be read. When you change your name on the phone that took it, while it still has the BOARD ID it took the name with, the old one is freed at the same moment. If you move
   to a new phone with CLOUD SAVE, your name comes with your saved game, but a name you then change stays taken under your
-  earlier BOARD ID until you ask us to delete it. After RESET GAME your name does not come back: it stays taken under your
-  earlier BOARD ID until you ask us to delete it.
+  earlier BOARD ID: we keep it reserved so that no one else can take it (see "How long" below). After RESET GAME your name
+  does not come back: it stays reserved under your earlier BOARD ID in the same way.
 </p>
 <p>
   <strong>Reports.</strong> The <strong>!</strong> beside a chosen name, on a board, in an online room or after a team
@@ -237,15 +237,22 @@
 <p>
   <strong>How long.</strong> Entries are deleted automatically 30 days after a daily board closes, 90 days after a
   weekly board closes and 365 days after a monthly board closes; reports 90 days after they are made (usually within a
-  day of those dates). A hidden name stays on the list until we restore it or you ask us to delete it. A name you hold
-  is kept while you hold it: it is deleted when you change it, or when you ask us to delete your data (include your
-  BOARD ID and Player ID - DELETE DATA writes both - and your name if you have moved to a new phone or used RESET GAME). If you stop playing, your name stays
-  taken until you ask us to delete it.
+  day of those dates). A hidden name stays on the list until we restore it. A name you hold
+  is kept while you hold it, and is deleted when you change it on the phone that took it, while that phone still has the
+  BOARD ID it took the name with. Because the BOARD ID is public and our servers cannot link it to your Player ID, we
+  cannot yet confirm that a deletion request comes from the phone that holds the name: when you ask us to delete your
+  data, we delete your board entries, your reports and the anonymous sign-in as described above, but keep the name
+  reserved under your old BOARD ID, so that no one else can take it. A reserved name, like a name left under an earlier
+  BOARD ID after a move or RESET GAME, is not freed by changing it later; it stays reserved, and we will update this
+  policy when such a name can be deleted. If you stop playing, your name stays taken.
 </p>
 <p>
   <strong>Players under 13.</strong> Nothing is sent to the boards: no entry, no name and no report. Their own phone
   shows them at the place their best result would hold, worked out by reading the boards without the anonymous
-  sign-in. If we learn that a player under 18 chose a name, we remove it on request, from closed boards too.
+  sign-in. If we learn that a player under 18 chose a name, we hide it on request (write to us with the name) from all
+  boards in the game, closed boards too, and from online rooms, and it stays reserved so that no one else can take it.
+  Hiding a name does not ensure its complete or comprehensive removal: until they are deleted as described above, the
+  board entries and our database still hold it, and others may already have made copies, such as screenshots.
 </p>
 
 <h2>Writing to us, and test builds</h2>
